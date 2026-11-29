@@ -26,6 +26,8 @@ jobs:
         with:
           python-version: '3.12'
 
+      - name: Change discipline guard (no polling, no versioned copies)
+        run: node scripts/change-discipline-guard.mjs && node --test scripts/change-discipline-guard.test.mjs
       - name: Test normalization boundary
         run: python -m unittest discover -s tests -v
 
