@@ -14,6 +14,10 @@ Practical, vendor-neutral guides from Already Here LLC — a Phoenix managed IT 
 
 Need a technician in Arizona? [Request onsite dispatch](https://www.alreadyherellc.com/dispatch) or call (602) 882-2920.
 
+## Free learning resources
+
+- [Technology learning resources for parents and teachers]({{ '/learning/' | relative_url }}) (free printable PDF; no account required).
+
 ## All guides
 
 <ul class="post-list">
