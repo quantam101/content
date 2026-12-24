@@ -40,7 +40,9 @@ layout: default
   </div>
 
   {%- include related.html -%}
+  {%- unless page.free_resource == true -%}
   {%- include newsletter-signup.html -%}
+  {%- endunless -%}
   {%- include cta.html -%}
 
   {%- if site.disqus.shortname -%}
