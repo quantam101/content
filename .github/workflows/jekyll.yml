@@ -29,6 +29,9 @@ jobs:
         with:
           python-version: '3.12'
 
+      - name: Install Python test dependencies
+        run: pip install -r requirements.txt
+
       - name: Test article normalization
         run: python -m unittest discover -s tests -v
 

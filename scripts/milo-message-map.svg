@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 260" role="img" aria-labelledby="title desc">
+  <title id="title">Network map with two message routes</title>
+  <desc id="desc">Milo connects to Ava and Bo. Ava and Bo each connect to the library, making two possible routes.</desc>
+  <line x1="150" y1="130" x2="350" y2="65" stroke="#16707a" stroke-width="7" stroke-linecap="round"/>
+  <line x1="150" y1="130" x2="350" y2="195" stroke="#16707a" stroke-width="7" stroke-linecap="round"/>
+  <line x1="370" y1="65" x2="560" y2="130" stroke="#16707a" stroke-width="7" stroke-linecap="round"/>
+  <line x1="370" y1="195" x2="560" y2="130" stroke="#16707a" stroke-width="7" stroke-linecap="round"/>
+  <rect x="60" y="100" width="180" height="64" rx="15" fill="#fdeaa7" stroke="#16707a" stroke-width="5"/>
+  <rect x="270" y="30" width="180" height="64" rx="15" fill="#e5f4ef" stroke="#16707a" stroke-width="5"/>
+  <rect x="270" y="166" width="180" height="64" rx="15" fill="#e5f4ef" stroke="#16707a" stroke-width="5"/>
+  <rect x="480" y="100" width="180" height="64" rx="15" fill="#fdeaa7" stroke="#16707a" stroke-width="5"/>
+  <text x="150" y="139" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="25" font-weight="700" fill="#102a43">Milo</text>
+  <text x="360" y="69" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="25" font-weight="700" fill="#102a43">Ava</text>
+  <text x="360" y="205" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="25" font-weight="700" fill="#102a43">Bo</text>
+  <text x="570" y="139" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="25" font-weight="700" fill="#102a43">Library</text>
+</svg>

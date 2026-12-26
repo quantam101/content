@@ -3,6 +3,8 @@ import unittest
 from html.parser import HTMLParser
 from pathlib import Path
 
+from pypdf import PdfReader
+
 ROOT = Path(__file__).parents[1]
 LANDING = ROOT / "learning" / "index.md"
 ACCESSIBLE = ROOT / "learning" / "milo-and-the-message-map-accessible.html"
@@ -35,6 +37,7 @@ class MiloLearningResourceTests(unittest.TestCase):
         cls.landing = LANDING.read_text(encoding="utf-8")
         cls.accessible = ACCESSIBLE.read_text(encoding="utf-8")
         cls.pdf = PDF.read_bytes()
+        cls.reader = PdfReader(str(PDF))
 
     def test_landing_page_is_private_direct_link_resource_with_real_byline(self):
         self.assertIn("noindex: true", self.landing)
@@ -83,7 +86,7 @@ class MiloLearningResourceTests(unittest.TestCase):
             "Learning goal",
             "Suggested activity (10–15 minutes)",
             "Answer key",
-            "No child account, sign-up form, personal-information submission, payment",
+            "no child account, sign-up form, personal-information submission, purchase",
             "Commercial reuse, resale, republication, adaptation",
         ):
             self.assertIn(expected, self.accessible)
@@ -94,14 +97,70 @@ class MiloLearningResourceTests(unittest.TestCase):
         self.assertNotIn("Google Analytics", combined)
         self.assertNotIn("gtag(", combined)
 
-    def test_pdf_is_four_pages_with_english_language_metadata(self):
+    def test_pdf_is_tagged_production_accessible_four_page_resource(self):
         self.assertTrue(self.pdf.startswith(b"%PDF-"), "Milo PDF must be a valid PDF file")
-        self.assertIn(b"/Type /Pages", self.pdf)
-        self.assertIn(b"/Count 4", self.pdf)
-        self.assertIn(b"/Lang (en\\055US)", self.pdf)
-        self.assertIn(b"/Title", self.pdf)
-        self.assertIn(b"/Author", self.pdf)
-        self.assertIn(b"/Keywords", self.pdf)
+        root = self.reader.trailer["/Root"]
+        self.assertEqual(len(self.reader.pages), 4)
+        self.assertEqual(root.get("/Lang"), "en-US")
+        self.assertEqual((root.get("/MarkInfo") or {}).get("/Marked"), True)
+        self.assertIn("/StructTreeRoot", root, "print PDF must retain its logical structure tree")
+        xmp = root["/Metadata"].get_object().get_data().decode("utf-8")
+        self.assertIn('pdfuaid:part="1"', xmp, "print PDF must declare PDF/UA-1")
+        metadata = self.reader.metadata or {}
+        self.assertEqual(metadata.get("/Title"), "Milo and the Message Map - Free Classroom Edition")
+        self.assertEqual(metadata.get("/Author"), "Already Here LLC Learning Lab")
+        self.assertIn("networks", metadata.get("/Keywords", ""))
+
+        extracted = " ".join("\n".join(page.extract_text() or "" for page in self.reader.pages).split())
+        for expected in (
+            "arrange four labeled objects",
+            "raised-line materials or verbally describe",
+            "Accept an accurate drawing, object",
+            "arrangement, raised-line version or verbal description",
+            "No child account",
+            "analytics, tracking, or completion upload",
+        ):
+            self.assertIn(expected, extracted)
+        self.assertNotIn("CANDIDATE", extracted)
+        self.assertNotIn("NOT FOR PUBLICATION", extracted)
+
+    def test_pdf_map_figure_has_alternative_text(self):
+        figure_alts = []
+
+        def walk(node):
+            obj = node.get_object() if hasattr(node, "get_object") else node
+            if not hasattr(obj, "keys"):
+                return
+            if obj.get("/S") == "/Figure":
+                figure_alts.append(str(obj.get("/Alt") or ""))
+            children = obj.get("/K")
+            if isinstance(children, list):
+                for child in children:
+                    walk(child)
+            elif children is not None and not isinstance(children, int):
+                walk(children)
+
+        walk(self.reader.trailer["/Root"]["/StructTreeRoot"])
+        self.assertTrue(any("Milo connects to Ava" in alt and "Milo to Bo to Library" in alt for alt in figure_alts), figure_alts)
+
+    def test_pdf_uses_semantic_heading_and_list_tags(self):
+        tags = set()
+
+        def walk(node):
+            obj = node.get_object() if hasattr(node, "get_object") else node
+            if not hasattr(obj, "keys"):
+                return
+            if obj.get("/S"):
+                tags.add(str(obj.get("/S")))
+            children = obj.get("/K")
+            if isinstance(children, list):
+                for child in children:
+                    walk(child)
+            elif children is not None and not isinstance(children, int):
+                walk(children)
+
+        walk(self.reader.trailer["/Root"]["/StructTreeRoot"])
+        self.assertTrue({"/H1", "/H2", "/L", "/LI", "/Lbl", "/LBody", "/Figure", "/Caption"}.issubset(tags), tags)
 
 
 if __name__ == "__main__":

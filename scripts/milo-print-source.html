@@ -1,0 +1,283 @@
+<!doctype html>
+<html lang="en-US">
+<head>
+<meta charset="utf-8">
+<title>Milo and the Message Map - Free Classroom Edition</title>
+<meta name="author" content="Already Here LLC Learning Lab">
+<meta name="description" content="Original paper-only network learning resource for parents and educators">
+<meta name="keywords" content="networks, routing, backup paths, unplugged computing, elementary education, free printable">
+<meta name="generator" content="Already Here LLC Learning Lab print build">
+<style>
+  @page {
+    size: Letter;
+    margin: 0.58in 0.62in 0.66in;
+    @bottom-left {
+      content: "Milo and the Message Map  |  Already Here LLC Learning Lab";
+      color: #667085;
+      font: 7.5pt "Liberation Sans", sans-serif;
+    }
+    @bottom-right {
+      content: "Page " counter(page) " of " counter(pages);
+      color: #667085;
+      font: 7.5pt "Liberation Sans", sans-serif;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    color: #172b3a;
+    font: 10.4pt/1.46 "Liberation Sans", Arial, sans-serif;
+  }
+  .page { page-break-after: always; }
+  .page:last-child { page-break-after: auto; }
+  .eyebrow {
+    margin: 0 0 0.16in;
+    color: #16707a;
+    font-size: 7.8pt;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+  }
+  h1, h2, h3 { color: #102a43; line-height: 1.12; margin: 0; }
+  h1 { font-size: 27pt; letter-spacing: -0.02em; }
+  h2 { font-size: 17pt; margin-bottom: 0.14in; }
+  h3 { font-size: 12.5pt; margin: 0.18in 0 0.07in; color: #16707a; }
+  p { margin: 0 0 0.1in; }
+  .cover-band {
+    background: #102a43;
+    color: white;
+    margin: -0.15in -0.2in 0.22in;
+    padding: 0.24in 0.2in 0.25in;
+  }
+  .cover-band h1 { color: white; margin-top: 0.04in; }
+  .cover-band .eyebrow { color: #9bd8dc; margin-bottom: 0.08in; }
+  .byline { font-size: 10.2pt; font-weight: 700; margin: 0.1in 0 0.04in; }
+  .subtitle { font-size: 10pt; margin: 0; }
+  .version { color: #52606d; font-size: 9pt; margin-top: 0.05in; }
+  .section-heading { color: #16707a; font-size: 14.5pt; margin-top: 0.15in; }
+  .story p { font-size: 10.7pt; }
+  .callout {
+    background: #fff0bd;
+    border-radius: 6pt;
+    margin-top: 0.18in;
+    padding: 0.11in 0.14in;
+    font-size: 9.8pt;
+  }
+  .callout strong { color: #6b4e00; }
+  .map {
+    margin: 0.05in 0 0.13in;
+    text-align: center;
+  }
+  .map img { width: 5.7in; max-width: 100%; }
+  figcaption { color: #52606d; font-size: 8.5pt; margin-top: 0.04in; }
+  .description {
+    border-left: 3pt solid #16707a;
+    color: #334e68;
+    margin: 0.08in 0 0.12in;
+    padding-left: 0.12in;
+    font-size: 9.5pt;
+  }
+  .vocab {
+    background: #e5f4ef;
+    border-radius: 6pt;
+    padding: 0.11in 0.14in;
+  }
+  .vocab h3 { margin-top: 0; }
+  dl { margin: 0; }
+  dt { display: inline; font-weight: 700; }
+  dd { display: inline; margin: 0; }
+  .vocab dl div { margin: 0.035in 0; }
+  .safety {
+    background: #fff0bd;
+    border-radius: 5pt;
+    margin: 0.1in 0 0.14in;
+    padding: 0.08in 0.12in;
+    font-size: 9.2pt;
+  }
+  .activity-card {
+    border: 1.4pt solid #16707a;
+    border-radius: 7pt;
+    padding: 0.13in 0.15in;
+  }
+  .activity-card h2 { color: #16707a; margin-bottom: 0.08in; }
+  ol, ul { margin: 0; padding-left: 0.22in; }
+  li { margin: 0 0 0.075in; padding-left: 0.03in; }
+  .choices { list-style: upper-alpha; margin-left: 0.14in; }
+  .continued { counter-reset: list-item 3; }
+  .workspace {
+    border: 1.2pt solid #16707a;
+    border-radius: 7pt;
+    height: 1.05in;
+    margin-top: 0.06in;
+  }
+  .facilitator-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.14in;
+  }
+  .panel {
+    border-radius: 7pt;
+    padding: 0.12in 0.14in;
+  }
+  .panel.teal { background: #e5f4ef; }
+  .panel.gold { background: #fff0bd; }
+  .panel h3:first-child { margin-top: 0; }
+  .discussion-panel { margin-top: 0.12in; }
+  .answer-key {
+    border-left: 4pt solid #16707a;
+    padding-left: 0.13in;
+  }
+  .small { color: #52606d; font-size: 8.8pt; }
+  .rights-page h2 { color: #16707a; font-size: 18pt; }
+  .rights-card {
+    border-top: 3pt solid #16707a;
+    background: #f3f7f7;
+    border-radius: 0 0 6pt 6pt;
+    margin-bottom: 0.13in;
+    padding: 0.13in 0.15in;
+  }
+  .rights-card h3 { margin-top: 0; }
+  .footer-note {
+    border-top: 1pt solid #16707a;
+    color: #334e68;
+    margin-top: 0.18in;
+    padding-top: 0.12in;
+    font-size: 9.2pt;
+  }
+  a { color: #12616a; text-decoration: none; }
+</style>
+</head>
+<body>
+<section class="page" aria-labelledby="cover-title">
+  <div class="cover-band">
+    <p class="eyebrow">Already Here LLC • Learning Lab • Free sample</p>
+    <h1 id="cover-title">Milo and the Message Map</h1>
+  </div>
+  <p class="byline">By Already Here LLC Learning Lab</p>
+  <p class="subtitle">An unplugged technology story, paper-only activity, and adult facilitator answer key for ages 7–10.</p>
+  <p class="version">Version 1.0 · Published December 24, 2026</p>
+
+  <h2 class="section-heading">Story: the message finds a path</h2>
+  <div class="story">
+    <p>Milo wanted to send a paper message to the library table. His friend Ava sat between them, so Milo passed his note to Ava. She passed it to the library helper.</p>
+    <p>“That was a network!” said Ms. Rivera. “A network is a group of connected things that can share information. The connections are paths a message can travel.”</p>
+    <p>Then Ava had to leave her seat. Milo looked at his message map. Would his note still reach the library? He spotted another route through Bo.</p>
+  </div>
+
+  <h2 class="section-heading">The backup path</h2>
+  <div class="story">
+    <p>Milo carried the paper note to Bo. Bo sent it to the library table. “It worked!” Milo smiled. “There were two ways to get there.”</p>
+    <p>“Exactly,” Ms. Rivera said. “A backup path can help if the first path is unavailable. But not every network has a backup. We check our map before we make a plan.”</p>
+    <p>Milo drew both paths on his paper map. When the class played the game again, everyone knew which connection to use. He learned that good maps make it easier for people to solve problems together.</p>
+  </div>
+
+  <div class="callout"><strong>Think about it:</strong> Which helper gives Milo another path when Ava is away? What would happen if both helpers were away?</div>
+</section>
+
+<section class="page" aria-labelledby="map-heading">
+  <p class="eyebrow">Map and vocabulary</p>
+  <h2 id="map-heading">Message map</h2>
+  <figure class="map">
+    <img src="milo-message-map.svg" alt="Message map diagram: Milo connects to Ava and to Bo. Ava connects to Library, and Bo connects to Library. The two routes are Milo to Ava to Library and Milo to Bo to Library.">
+    <figcaption>Figure 1. Milo can reach the library through Ava or through Bo.</figcaption>
+  </figure>
+  <p class="description"><strong>Map description:</strong> Milo is connected to Ava and to Bo. Ava is connected to the Library, and Bo is connected to the Library. Route 1 is Milo to Ava to Library. Route 2 is Milo to Bo to Library.</p>
+
+  <div class="vocab" aria-labelledby="words-heading">
+    <h3 id="words-heading">Words to know</h3>
+    <dl>
+      <div><dt>Network:</dt> <dd>connected things that can share information.</dd></div>
+      <div><dt>Route:</dt> <dd>a path a message travels.</dd></div>
+      <div><dt>Backup:</dt> <dd>another way to do a job when the first way is unavailable.</dd></div>
+    </dl>
+  </div>
+  <p class="safety"><strong>Safety:</strong> This is a pretend, paper-only network. Do not open devices, touch electrical connections, or share personal information online.</p>
+
+  <div class="activity-card" aria-labelledby="activity-heading">
+    <h2 id="activity-heading">Try it: paper-only activity</h2>
+    <ol>
+      <li><strong>Trace, redraw or describe the two routes.</strong> Draw an arrow from Milo to each helper, then from each helper to the library. If drawing is not accessible, arrange four labeled objects or say each path aloud, such as “Milo to Ava to Library.”</li>
+      <li><strong>If Ava is away, which route can Milo use?</strong></li>
+      <li><strong>Choose the best meaning of a route:</strong>
+        <ol class="choices" type="A">
+          <li>A type of paper</li>
+          <li>A path a message travels</li>
+          <li>A person who owns a computer</li>
+        </ol>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<section class="page" aria-labelledby="activity-continued">
+  <p class="eyebrow">Activity and facilitator guide</p>
+  <h2 id="activity-continued">Finish the activity</h2>
+  <ol class="continued">
+    <li><strong>Invent your own paper or tactile network.</strong> Draw four circles and two different paths between the first and last circle. A learner who cannot draw may arrange four labeled objects, use raised-line materials or verbally describe two distinct paths instead.</li>
+  </ol>
+  <div class="workspace" aria-label="Optional drawing workspace"></div>
+
+  <h2 class="section-heading">Adult facilitator and answer key</h2>
+  <div class="facilitator-grid">
+    <div class="panel teal">
+      <h3>Learning goal</h3>
+      <p>Learners identify a network as connected things, trace a path for a message, and explain how an alternative route can help when a connection is unavailable.</p>
+    </div>
+    <div class="panel gold">
+      <h3>Suggested activity (10–15 minutes)</h3>
+      <p>Use four paper cards or four seats: Milo, Ava, Bo, and Library. Let a learner pass a pretend note through Ava, then declare Ava unavailable. Try the alternate paper route through Bo. No live network equipment or online account is required.</p>
+    </div>
+  </div>
+  <div class="answer-key">
+    <h3>Answer key</h3>
+    <ol>
+      <li>Milo to Ava to Library and Milo to Bo to Library.</li>
+      <li>Milo to Bo to Library.</li>
+      <li>B. A path a message travels.</li>
+      <li>Many correct maps are possible; two distinct connected routes between the start and finish demonstrate the idea. Accept an accurate drawing, object arrangement, raised-line version or verbal description.</li>
+    </ol>
+  </div>
+  <div class="panel teal discussion-panel">
+    <h3>Discussion and extension</h3>
+    <p>Ask: What if both helpers are away? How can a good map help us notice a missing connection? Explain that real networks can be more complex and require authorized people to make changes.</p>
+  </div>
+</section>
+
+<section class="page rights-page" aria-labelledby="rights-heading">
+  <p class="eyebrow">Reuse, privacy, and facilitation</p>
+  <h2 id="rights-heading">Rights, permissions, and privacy</h2>
+
+  <div class="rights-card">
+    <h3>Free educational use</h3>
+    <p>Published by Already Here LLC. Free for personal, family, and individual classroom use with attribution. Sharing the official download link is welcome.</p>
+  </div>
+  <div class="rights-card">
+    <h3>Permission boundaries</h3>
+    <p>Commercial reuse, resale, republication, adaptation, and large-scale redistribution require prior written permission to the extent protected by applicable law. Statutory exceptions remain unaffected.</p>
+  </div>
+  <div class="rights-card">
+    <h3>Child-safe privacy posture</h3>
+    <p>No child account, sign-up form, personal-information submission, purchase, analytics, tracking, or completion upload is required for this activity. Do not send children’s personal information or completed activities to Already Here LLC.</p>
+  </div>
+  <div class="rights-card">
+    <h3>Official copy and permission requests</h3>
+    <p>Official copy and permissions: <a href="https://www.alreadyherellc.com/content/learning/">https://www.alreadyherellc.com/content/learning/</a></p>
+    <p>Adult facilitators may contact Already Here LLC through <a href="https://www.alreadyherellc.com/">https://www.alreadyherellc.com/</a> without children’s personal information.</p>
+  </div>
+  <div class="rights-card">
+    <h3>Print and facilitation checklist</h3>
+    <ul>
+      <li>Print one copy per learner or pair, or display it for group completion.</li>
+      <li>Prepare four paper labels or seats: Milo, Ava, Bo, and Library.</li>
+      <li>Before starting, choose drawing, object arrangement, raised-line completion, or verbal completion.</li>
+      <li>Keep the activity offline and do not submit children’s work or personal information.</li>
+    </ul>
+  </div>
+
+  <div class="footer-note">
+    <p><strong>By Already Here LLC Learning Lab</strong> · Version 1.0 · Published December 24, 2026 · Ages 7–10</p>
+    <p>Print or share the unmodified file with attribution. For learners who cannot draw or trace, use the object-arrangement, raised-line or verbal-completion options described in the activity and answer key.</p>
+  </div>
+</section>
+</body>
+</html>
