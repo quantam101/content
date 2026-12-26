@@ -77,6 +77,8 @@ class MiloLearningResourceTests(unittest.TestCase):
             "Milo wanted to send a paper message",
             "The backup path",
             "paper-only activity",
+            "arrange four labeled objects",
+            "raised-line materials or verbally describe",
             "Adult facilitator and answer key",
             "Learning goal",
             "Suggested activity (10–15 minutes)",
