@@ -23,4 +23,4 @@ This resource is provided to parents, teachers and other adult facilitators. Dow
 
 Published by Already Here LLC. Free for personal, family and individual classroom use with attribution. Sharing the official download link is welcome. Commercial reuse, resale, republication, adaptation and large-scale redistribution require prior written permission to the extent protected by applicable law. Statutory exceptions remain unaffected. Permissions and resources: [www.alreadyherellc.com/content/learning/](https://www.alreadyherellc.com/content/learning/).
 
-For permission requests, parents, educators and other adult facilitators may contact Already Here LLC through [our main website](https://www.alreadyherellc.com/). Please do not include children's personal information.
+For permission requests, parents, educators and other adult facilitators may contact Already Here LLC through [the Already Here LLC main website](https://www.alreadyherellc.com/). Please do not include children's personal information.
