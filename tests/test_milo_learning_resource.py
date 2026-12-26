@@ -192,7 +192,7 @@ class MiloLearningResourceTests(unittest.TestCase):
             if normalized in by_text:
                 self.assertEqual(by_text[normalized], href, "same link text must not go to different places")
             by_text[normalized] = href
-        self.assertIn("already here llc main website", by_text)
+        self.assertIn("the already here llc main website", by_text)
 
     def test_landing_has_single_bold_cta_and_no_at_a_glance_clutter(self):
         bold_links = re.findall(r"\*\*\[([^\]]+)\]\(([^)]+)\)\*\*", self.landing)
