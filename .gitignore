@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+.bundle/
+.jekyll-cache/
+.jekyll-metadata
+_site/
+vendor/
