@@ -70,6 +70,7 @@ class MiloLearningResourceTests(unittest.TestCase):
         self.assertIn("h3", parser.headings)
         self.assertGreaterEqual(parser.svg_titles, 1)
         self.assertGreaterEqual(parser.svg_descs, 1)
+        self.assertNotIn('height="auto"', self.accessible, "SVG height must use valid CSS rather than an invalid length attribute")
 
     def test_accessible_edition_contains_complete_story_activity_key_and_rights(self):
         for expected in (
