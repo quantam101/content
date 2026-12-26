@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Free learning resources for parents and teachers
-description: Free printable technology learning materials for adult facilitators. No account or payment required.
+description: "Milo and the Message Map: free printable paper-only story and activity for ages 7-10, for parents and teachers. No account or payment required."
 noindex: true
 sitemap: false
 privacy_resource: true
